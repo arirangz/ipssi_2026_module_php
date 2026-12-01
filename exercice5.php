@@ -4,7 +4,6 @@ $films = [
     ["title" => "Inception", "year" => 2010, "director" => "Christopher Nolan"],
     ["title" => "Tenet", "year" => 2022, "director" => "Christopher Nolan"],
     ["title" => "L'Odysée d'Ulysse", "year" => 2026, "director" => "Christopher Nolan"],
-
 ];
 
 ?>
