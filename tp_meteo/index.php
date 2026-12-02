@@ -22,8 +22,16 @@ $villes = [
         </select>
         <input type="submit" value="Voir la météo">
     </form>
+    <?php if (isset($_POST["ville"])): ?>
     <section>
-        
+        <?php
+            $indexVille = $_POST["ville"];
+            $ville = $villes[$indexVille];
+        ?>
+        <h2><?= $ville["name"] ?></h2>
+        <p>Temps : <?= $ville["weather"] ?></p>
+        <p>Température : min: <?= $ville["min_temp"] ?>° / max: <?= $ville["max_temp"] ?>°</p>
     </section>
+    <?php endif; ?>
 </body>
 </html>
